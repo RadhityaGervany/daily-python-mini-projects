@@ -1,0 +1,59 @@
+# 01 - Daily Expense Calculator
+
+A beginner-friendly command-line application for recording daily expenses and viewing simple summaries.
+
+## Features
+
+- Add an expense with a description and amount.
+- View all recorded expenses.
+- Calculate total expenses.
+- Calculate average expense.
+- Validate empty descriptions and invalid amounts.
+- Keep records during the current program session.
+
+> Note: This first version stores data in memory. Records are cleared when the program exits. Persistent storage will be a future improvement.
+
+## Requirements
+
+- Python 3.10 or newer
+- No third-party packages
+
+## Run
+
+```bash
+python main.py
+```
+
+On some Windows installations, use:
+
+```bash
+py main.py
+```
+
+## Example
+
+```text
+====================================
+       DAILY EXPENSE CALCULATOR
+====================================
+1. Add expense
+2. View expenses
+3. Show summary
+4. Exit
+Choose an option: 1
+
+Expense description: Lunch
+Amount (Rp): 25000
+Expense added successfully.
+```
+
+## Learning goals
+
+Practice variables, lists, dictionaries, functions, loops, conditionals, input validation, and formatted output.
+
+## Planned improvements
+
+- Save expenses to a JSON file.
+- Add expense dates and categories.
+- Filter expenses by category.
+- Export records to CSV.
