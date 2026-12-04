@@ -2,12 +2,12 @@
 
 Use this log to record genuine work completed. Do not add an entry just to create a contribution.
 
-| Day | Planned task | Status | Notes |
-|---|---|---|---|
-| 01 | Create the basic expense calculator | Not started | |
-| 02 | Improve input validation | Not started | |
-| 03 | Add expense categories | Not started | |
-| 04 | Add dates to expense records | Not started | |
-| 05 | Add JSON save/load | Not started | |
-| 06 | Add a delete-expense option | Not started | |
-| 07 | Review, test, and update documentation | Not started | |
+| Day | Planned task                           | Status      | Notes                                |
+| --- | -------------------------------------- | ----------- | ------------------------------------ |
+| 01  | Create the basic expense calculator    | Completed   | Created basic CLI application        |
+| 02  | Improve input validation               | Completed   | Added input retry and error handling |
+| 03  | Add expense categories                 | Not started |                                      |
+| 04  | Add dates to expense records           | Not started |                                      |
+| 05  | Add JSON save/load                     | Not started |                                      |
+| 06  | Add a delete-expense option            | Not started |                                      |
+| 07  | Review, test, and update documentation | Not started |                                      |

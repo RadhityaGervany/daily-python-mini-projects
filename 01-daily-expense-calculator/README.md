@@ -4,12 +4,16 @@ A beginner-friendly command-line application for recording daily expenses and vi
 
 ## Features
 
+## Features
+
 - Add an expense with a description and amount.
 - View all recorded expenses.
 - Calculate total expenses.
-- Calculate average expense.
-- Validate empty descriptions and invalid amounts.
-- Keep records during the current program session.
+- Calculate average expenses.
+- Validate empty expense descriptions.
+- Handle invalid numeric inputs.
+- Reject zero and negative amounts.
+- Retry input when validation fails.
 
 > Note: This first version stores data in memory. Records are cleared when the program exits. Persistent storage will be a future improvement.
 

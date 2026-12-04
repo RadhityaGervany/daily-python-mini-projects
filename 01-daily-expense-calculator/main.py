@@ -1,28 +1,43 @@
 """Daily Expense Calculator - a beginner-friendly CLI project."""
 
 
+
 def add_expense(expenses):
-    """Ask for an expense description and amount, then store the record."""
-    description = input("Expense description: ").strip()
+    """Add an expense with input validation."""
 
-    if not description:
-        print("Description cannot be empty.")
-        return
+    # Validate expense description
+    while True:
+        description = input("Expense description: ").strip()
 
-    amount_text = input("Amount (Rp): ").strip()
+        if description:
+            break
 
-    try:
-        amount = float(amount_text)
-    except ValueError:
-        print("Please enter a valid number.")
-        return
+        print("Error: Description cannot be empty. Try again.")
 
-    if amount <= 0:
-        print("Amount must be greater than zero.")
-        return
+    # Validate expense amount
+    while True:
+        amount_text = input("Amount (Rp): ").strip()
 
-    expenses.append({"description": description, "amount": amount})
-    print("Expense added successfully.")
+        try:
+            amount = float(amount_text)
+
+            if amount <= 0:
+                print("Error: Amount must be greater than zero.")
+                continue
+
+            break
+
+        except ValueError:
+            print("Error: Please enter a valid number.")
+
+    # Save valid expense
+    expenses.append({
+        "description": description,
+        "amount": amount
+    })
+
+    print("Expense added successfully!")
+
 
 
 def view_expenses(expenses):
