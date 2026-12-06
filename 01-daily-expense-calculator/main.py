@@ -1,20 +1,30 @@
-"""Daily Expense Calculator - a beginner-friendly CLI project."""
 
+"""Daily Expense Calculator - Day 3."""
+
+CATEGORIES = [
+    "Food & Beverage",
+    "Transportation",
+    "Shopping",
+    "Entertainment",
+    "Others"
+]
 
 
 def add_expense(expenses):
     """Add an expense with input validation."""
 
-    # Validate expense description
+    print("\n--- Add New Expense ---")
+
+    # Validate description
     while True:
         description = input("Expense description: ").strip()
 
         if description:
             break
 
-        print("Error: Description cannot be empty. Try again.")
+        print("Error: Description cannot be empty.")
 
-    # Validate expense amount
+    # Validate amount
     while True:
         amount_text = input("Amount (Rp): ").strip()
 
@@ -30,73 +40,113 @@ def add_expense(expenses):
         except ValueError:
             print("Error: Please enter a valid number.")
 
-    # Save valid expense
+    # Display available categories
+    print("\nSelect Expense Category:")
+
+    for index, category in enumerate(CATEGORIES, start=1):
+        print(f"{index}. {category}")
+
+    # Validate category
+    while True:
+        choice = input("Choose category (1-5): ").strip()
+
+        if choice in ["1", "2", "3", "4", "5"]:
+            category = CATEGORIES[int(choice) - 1]
+            break
+
+        print("Error: Please select a valid category.")
+
+    # Save expense
     expenses.append({
         "description": description,
-        "amount": amount
+        "amount": amount,
+        "category": category
     })
 
-    print("Expense added successfully!")
-
+    print("\nExpense added successfully!")
+    print(f"Category: {category}")
 
 
 def view_expenses(expenses):
     """Display all recorded expenses."""
+
     if not expenses:
-        print("No expenses recorded yet.")
+        print("\nNo expenses recorded yet.")
         return
 
-    print("\n--- Expense List ---")
+    print("\n========== EXPENSE LIST ==========")
+
     for number, expense in enumerate(expenses, start=1):
-        amount = expense["amount"]
-        print(f"{number}. {expense['description']} - Rp{amount:,.0f}")
+        print(
+            f"{number}. {expense['description']} | "
+            f"{expense['category']} | "
+            f"Rp{expense['amount']:,.0f}"
+        )
 
 
 def show_summary(expenses):
-    """Display total and average expense amounts."""
+    """Display total expenses by category."""
+
     if not expenses:
-        print("No data available for a summary.")
+        print("\nNo data available for summary.")
         return
 
-    total = sum(expense["amount"] for expense in expenses)
-    average = total / len(expenses)
+    print("\n========== CATEGORY SUMMARY ==========")
 
-    print("\n--- Expense Summary ---")
-    print(f"Number of expenses : {len(expenses)}")
-    print(f"Total expenses     : Rp{total:,.0f}")
-    print(f"Average expense    : Rp{average:,.0f}")
+    total = 0
+
+    for category in CATEGORIES:
+        category_total = sum(
+            expense["amount"]
+            for expense in expenses
+            if expense["category"] == category
+        )
+
+        total += category_total
+
+        print(f"{category:<20}: Rp{category_total:,.0f}")
+
+    print("-" * 40)
+    print(f"{'Total Expenses':<20}: Rp{total:,.0f}")
 
 
 def show_menu():
     """Display the main menu."""
-    print("\n" + "=" * 36)
+
+    print("\n" + "=" * 40)
     print("       DAILY EXPENSE CALCULATOR")
-    print("=" * 36)
+    print("=" * 40)
     print("1. Add expense")
     print("2. View expenses")
-    print("3. Show summary")
+    print("3. Show category summary")
     print("4. Exit")
 
 
 def main():
     """Run the application."""
+
     expenses = []
 
     while True:
         show_menu()
-        choice = input("Choose an option: ").strip()
+
+        choice = input("\nChoose an option: ").strip()
 
         if choice == "1":
             add_expense(expenses)
+
         elif choice == "2":
             view_expenses(expenses)
+
         elif choice == "3":
             show_summary(expenses)
+
         elif choice == "4":
-            print("Thank you for using Daily Expense Calculator!")
+            print("\nThank you for using Daily Expense Calculator!")
             break
+
         else:
-            print("Invalid option. Choose a number from 1 to 4.")
+            print("\nInvalid option. Choose a number from 1 to 4.")
 
 
 if __name__ == "__main__":

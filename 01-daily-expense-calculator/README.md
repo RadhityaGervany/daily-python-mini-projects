@@ -4,8 +4,6 @@ A beginner-friendly command-line application for recording daily expenses and vi
 
 ## Features
 
-## Features
-
 - Add an expense with a description and amount.
 - View all recorded expenses.
 - Calculate total expenses.
@@ -14,6 +12,16 @@ A beginner-friendly command-line application for recording daily expenses and vi
 - Handle invalid numeric inputs.
 - Reject zero and negative amounts.
 - Retry input when validation fails.
+- Assign categories to expenses.
+- Calculate expenses by category.
+
+## Available Categories
+
+- Food & Beverage
+- Transportation
+- Shopping
+- Entertainment
+- Others
 
 > Note: This first version stores data in memory. Records are cleared when the program exits. Persistent storage will be a future improvement.
 
