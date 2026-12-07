@@ -14,6 +14,10 @@ A beginner-friendly command-line application for recording daily expenses and vi
 - Retry input when validation fails.
 - Assign categories to expenses.
 - Calculate expenses by category.
+- Record the date of each expense.
+- Support manual expense date input.
+- Automatically use the current date when no date is provided.
+- Validate date format using YYYY-MM-DD.
 
 ## Available Categories
 
