@@ -18,6 +18,10 @@ A beginner-friendly command-line application for recording daily expenses and vi
 - Support manual expense date input.
 - Automatically use the current date when no date is provided.
 - Validate date format using YYYY-MM-DD.
+- Save expenses to a CSV file.
+- Load previously saved expenses when the program starts.
+- Automatically update CSV data when a new expense is added.
+- Preserve expense descriptions, amounts, categories, and dates.
 
 ## Available Categories
 
@@ -73,3 +77,8 @@ Practice variables, lists, dictionaries, functions, loops, conditionals, input v
 - Add expense dates and categories.
 - Filter expenses by category.
 - Export records to CSV.
+
+## Data Storage
+
+Expense data is stored locally in `expenses.csv`.
+The application automatically loads saved data when started.

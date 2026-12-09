@@ -1,4 +1,6 @@
 
+import csv
+from pathlib import Path
 from datetime import date, datetime
 
 CATEGORIES = [
@@ -8,6 +10,37 @@ CATEGORIES = [
     "Entertainment",
     "Others"
 ]
+
+CSV_FILE = Path(__file__).parent / "expenses.csv"
+
+
+def load_expenses():
+    expenses = []
+
+    if not CSV_FILE.exists():
+        return expenses
+
+    with open(CSV_FILE, mode="r", newline="", encoding="utf-8") as file:
+        reader = csv.DictReader(file)
+
+        for row in reader:
+            expenses.append({
+                "description": row["description"],
+                "amount": float(row["amount"]),
+                "category": row["category"],
+                "date": row["date"]
+            })
+
+    return expenses
+
+
+def save_expenses(expenses):
+    with open(CSV_FILE, mode="w", newline="", encoding="utf-8") as file:
+        fieldnames = ["description", "amount", "category", "date"]
+        writer = csv.DictWriter(file, fieldnames=fieldnames)
+
+        writer.writeheader()
+        writer.writerows(expenses)
 
 
 def add_expense(expenses):
@@ -77,7 +110,8 @@ def add_expense(expenses):
         "date": expense_date
     })
 
-    print("\nExpense added successfully!")
+    save_expenses(expenses)
+    print("\nExpense added and saved successfully!")
 
 
 def view_expenses(expenses):
@@ -126,7 +160,8 @@ def show_menu():
 
 
 def main():
-    expenses = []
+    expenses = load_expenses()
+    print(f"Loaded {len(expenses)} expense(s) from CSV.")
 
     while True:
         show_menu()
