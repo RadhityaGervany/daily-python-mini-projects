@@ -22,6 +22,10 @@ A beginner-friendly command-line application for recording daily expenses and vi
 - Load previously saved expenses when the program starts.
 - Automatically update CSV data when a new expense is added.
 - Preserve expense descriptions, amounts, categories, and dates.
+- Filter expenses by a specific date.
+- Filter expenses within a date range.
+- Calculate total expenses for a selected period.
+- Display the number of transactions in filter results.
 
 ## Available Categories
 
