@@ -26,6 +26,10 @@ A beginner-friendly command-line application for recording daily expenses and vi
 - Filter expenses within a date range.
 - Calculate total expenses for a selected period.
 - Display the number of transactions in filter results.
+- Generate monthly expense reports.
+- Calculate total expenses for each month.
+- Count monthly transactions.
+- Identify the highest spending category.
 
 ## Available Categories
 

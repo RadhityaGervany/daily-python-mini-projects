@@ -151,6 +151,56 @@ def show_summary(expenses):
     print(f"Total Expenses: Rp{total:,.0f}")
 
 
+def show_monthly_report(expenses):
+    print("\n========== MONTHLY EXPENSE REPORT ==========")
+
+    if not expenses:
+        print("No expenses recorded yet.")
+        return
+
+    monthly_data = {}
+
+    for expense in expenses:
+        expense_date = datetime.strptime(
+            expense["date"], "%Y-%m-%d"
+        )
+
+        month = expense_date.strftime("%Y-%m")
+
+        if month not in monthly_data:
+            monthly_data[month] = {
+                "total": 0,
+                "transactions": 0,
+                "categories": {}
+            }
+
+        monthly_data[month]["total"] += expense["amount"]
+        monthly_data[month]["transactions"] += 1
+
+        category = expense["category"]
+
+        monthly_data[month]["categories"][category] = (
+            monthly_data[month]["categories"].get(category, 0)
+            + expense["amount"]
+        )
+
+    for month in sorted(monthly_data):
+        data = monthly_data[month]
+
+        highest_category = max(
+            data["categories"],
+            key=data["categories"].get
+        )
+
+        print(f"\nMonth: {month}")
+        print(f"Total Expenses: Rp{data['total']:,.0f}")
+        print(f"Transactions: {data['transactions']}")
+        print(f"Highest Category: {highest_category}")
+
+    print("\n============================================")
+
+
+
 def filter_expenses_by_date(expenses):
     print("\n========== FILTER BY DATE ==========")
 
@@ -252,13 +302,17 @@ def filter_menu(expenses):
             print("Invalid option. Please choose 1-3.")
 
 
+
 def show_menu():
     print("\n========== DAILY EXPENSE CALCULATOR ==========")
     print("1. Add Expense")
     print("2. View Expenses")
     print("3. Show Summary")
     print("4. Filter Expenses by Date")
-    print("5. Exit")
+    print("5. Monthly Expense Report")
+    print("6. Exit")
+
+
 
 
 def main():
@@ -268,7 +322,7 @@ def main():
     while True:
         show_menu()
 
-        choice = input("Choose an option (1-5): ").strip()
+        choice = input("Choose an option (1-6): ").strip()
 
         if choice == "1":
             add_expense(expenses)
@@ -283,12 +337,16 @@ def main():
             filter_menu(expenses)
 
         elif choice == "5":
+            show_monthly_report(expenses)
+
+        elif choice == "6":
             print("Thank you for using Daily Expense Calculator!")
             break
 
         else:
-            print("Invalid option. Please choose 1-5.")
+            print("Invalid option. Please choose 1-6.")
 
 
 if __name__ == "__main__":
     main()
+
