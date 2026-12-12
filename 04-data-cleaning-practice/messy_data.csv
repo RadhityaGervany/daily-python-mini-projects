@@ -1,0 +1,14 @@
+
+employee_id,name,age,department,salary,city
+1,Andi,25,IT,8000000,Jakarta
+2,Budi,30,Finance,6500000,Bekasi
+3,Citra,,HR,6000000,Depok
+4,Dina,28,IT,9000000,Jakarta
+5,Eko,35,Marketing,,Bogor
+6,Fajar,32,Finance,7000000,Bekasi
+7,Gita,27,IT,8500000,depok
+8,Hadi,29,Marketing,6000000,Jakarta
+9,Intan,31,HR,6500000,Bogor
+10,Joko,40,Finance,7500000,JAKARTA
+11,Andi,25,IT,8000000,Jakarta
+12,Rina,26,IT,invalid,Jakarta
