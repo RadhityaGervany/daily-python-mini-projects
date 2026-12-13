@@ -14,22 +14,25 @@ Use this log to record genuine work completed. Do not add an entry just to creat
 
 ## Day 8 - SQL and Data Science
 
+## Day 9 - Web Development
+
 ### Completed Activities
 
-1. Created SQL Employee Database Analysis using SQLite.
-2. Practiced SQL queries including SELECT, WHERE, GROUP BY, HAVING, and ORDER BY.
-3. Created Data Cleaning Practice using Python and Pandas.
-4. Handled missing values, duplicate records, and inconsistent data.
-5. Exported cleaned data into CSV format.
+1. Created a Simple Task Tracker web application.
+2. Implemented task creation and deletion.
+3. Added task completion functionality.
+4. Implemented task filtering.
+5. Used Local Storage to persist task data.
+6. Updated repository documentation.
 
 ### Skills Learned
 
-- SQL fundamentals
-- SQLite database management
-- Python Pandas
-- Data cleaning
-- Missing value handling
-- Duplicate removal
-- Data standardization
+- HTML
+- CSS
+- JavaScript
+- DOM Manipulation
+- Event Handling
+- Local Storage
+- Responsive Web Design
 
 Status: Completed

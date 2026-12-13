@@ -4,18 +4,20 @@ A collection of small, beginner-friendly projects built with Python. The goal is
 
 ## Project list
 
-| No. | Project | Status |
-|---|---|---|
-| 01 | Daily Expense Calculator | In progress |
-| 02 | Number Guessing Game | Planned |
-| 03 | Password Strength Checker | Planned |
-| 04 | Student Grade Calculator | Planned |
-| 05 | Simple Contact Manager | Planned |
-| 06 | CSV Data Analyzer | Planned |
-| 07 | Weather Data Simulator | Planned |
-| 08 | Personal Finance Dashboard | Planned |
-| 09 | SQL Practice Database | Planned |
-| 10 | Simple Machine Learning Predictor | Planned |
+## Project List
+
+| No. | Project                           | Status    |
+| --- | --------------------------------- | --------- |
+| 01  | Daily Expense Calculator          | Completed |
+| 02  | Sales Data Analysis               | Completed |
+| 03  | SQL Employee Database             | Completed |
+| 04  | Data Cleaning Practice            | Completed |
+| 05  | Simple Task Tracker               | Completed |
+| 06  | CSV Data Analyzer                 | Planned   |
+| 07  | Weather Data Simulator            | Planned   |
+| 08  | Personal Finance Dashboard        | Planned   |
+| 09  | SQL Practice Database             | Planned   |
+| 10  | Simple Machine Learning Predictor | Planned   |
 
 ## Getting started
 
