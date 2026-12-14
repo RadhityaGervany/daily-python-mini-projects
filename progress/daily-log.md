@@ -36,3 +36,25 @@ Use this log to record genuine work completed. Do not add an entry just to creat
 - Responsive Web Design
 
 Status: Completed
+
+## Day 10 - Python File Automation
+
+### Completed Activities
+
+1. Created a Python file organizer.
+2. Implemented automatic file categorization.
+3. Added preview and apply modes.
+4. Prevented filename overwriting.
+5. Created automated unit tests.
+6. Documented the project.
+
+### Skills Learned
+
+- Python automation
+- File handling
+- Directory management
+- pathlib and shutil
+- Command-line arguments
+- Unit testing
+
+Status: Completed
