@@ -1,0 +1,17 @@
+
+order_id,date,product,category,quantity,unit_price
+1,2026-01-05,Laptop,Electronics,2,7500000
+2,2026-01-10,Mouse,Accessories,10,150000
+3,2026-01-15,Keyboard,Accessories,5,300000
+4,2026-02-03,Monitor,Electronics,3,2500000
+5,2026-02-08,Headset,Accessories,8,450000
+6,2026-02-14,Laptop,Electronics,1,7500000
+7,2026-03-02,Keyboard,Accessories,12,300000
+8,2026-03-09,Monitor,Electronics,4,2500000
+9,2026-03-18,Headset,Accessories,6,450000
+10,2026-03-22,Mouse,Accessories,15,150000
+11,2026-04-05,Laptop,Electronics,2,7500000
+12,2026-04-12,Monitor,Electronics,3,2500000
+13,2026-04-18,Mouse,Accessories,20,150000
+14,2026-05-02,Keyboard,Accessories,10,300000
+15,2026-05-15,Laptop,Electronics,1,7500000
