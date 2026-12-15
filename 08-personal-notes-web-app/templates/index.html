@@ -1,0 +1,31 @@
+{% extends "base.html" %} {% block title %}My Notes{% endblock %} {% block
+content %}
+<div class="page-heading">
+  <div>
+    <h1>My Notes</h1>
+    <p>Manage your personal notes.</p>
+  </div>
+  <a class="button" href="{{ url_for('add') }}">+ Add Note</a>
+</div>
+
+{% if notes %}
+<div class="notes-grid">
+  {% for note in notes %}
+  <article class="note-card">
+    <h2>{{ note.title }}</h2>
+    <p>{{ note.content }}</p>
+    <small>{{ note.created_at }}</small>
+
+    <div class="actions">
+      <a href="{{ url_for('edit', note_id=note.id) }}"> Edit </a>
+
+      <form action="{{ url_for('delete', note_id=note.id) }}" method="POST">
+        <button class="delete-button" type="submit">Delete</button>
+      </form>
+    </div>
+  </article>
+  {% endfor %}
+</div>
+{% else %}
+<p class="empty-state">No notes yet. Create your first note!</p>
+{% endif %} {% endblock %}
