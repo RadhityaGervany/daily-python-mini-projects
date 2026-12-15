@@ -58,3 +58,25 @@ Status: Completed
 - Unit testing
 
 Status: Completed
+
+## Day 11 - Sales Performance Dashboard
+
+### Completed Activities
+
+1. Created a sales performance analysis project.
+2. Calculated total revenue and transaction metrics.
+3. Analyzed sales by product category.
+4. Analyzed monthly revenue trends.
+5. Identified top-performing products.
+6. Generated data visualization charts.
+
+### Skills Learned
+
+- Python
+- Pandas
+- Matplotlib
+- Data aggregation
+- GroupBy operations
+- Data visualization
+
+Status: Completed
