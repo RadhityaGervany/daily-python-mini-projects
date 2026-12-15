@@ -80,3 +80,25 @@ Status: Completed
 - Data visualization
 
 Status: Completed
+
+## Day 12 - Personal Notes Web App
+
+### Completed Activities
+
+1. Created a Flask web application.
+2. Implemented SQLite database integration.
+3. Added Create, Read, Update, and Delete operations.
+4. Created HTML templates using Jinja2.
+5. Added form validation.
+6. Designed a responsive interface.
+
+### Skills Learned
+
+- Python Flask
+- SQLite
+- CRUD operations
+- HTML and CSS
+- Jinja2
+- HTTP GET and POST
+
+Status: Completed
