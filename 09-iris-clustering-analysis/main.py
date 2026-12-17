@@ -117,3 +117,86 @@ df.to_csv(
 
 print("\nAnalisis berhasil diselesaikan.")
 print("Hasil tersimpan di folder output.")
+
+
+# 10. Evaluasi jumlah cluster menggunakan Silhouette Score
+
+print("\n=== CLUSTER NUMBER EVALUATION ===")
+
+evaluation_results = []
+
+for n_clusters in range(2, 7):
+
+    kmeans = KMeans(
+        n_clusters=n_clusters,
+        random_state=42,
+        n_init=10
+    )
+
+    cluster_labels = kmeans.fit_predict(scaled_data)
+
+    score = silhouette_score(
+        scaled_data,
+        cluster_labels
+    )
+
+    evaluation_results.append({
+        "n_clusters": n_clusters,
+        "silhouette_score": score
+    })
+
+    print(
+        f"Clusters: {n_clusters} | "
+        f"Silhouette Score: {score:.4f}"
+    )
+
+
+# 11. Menyimpan hasil evaluasi
+
+evaluation_df = pd.DataFrame(evaluation_results)
+
+evaluation_df.to_csv(
+    "output/cluster_evaluation.csv",
+    index=False
+)
+
+
+# 12. Menentukan jumlah cluster terbaik
+
+best_result = evaluation_df.loc[
+    evaluation_df["silhouette_score"].idxmax()
+]
+
+print("\n=== BEST CLUSTER RESULT ===")
+print("Best number of clusters:", int(best_result["n_clusters"]))
+print(
+    "Best Silhouette Score:",
+    round(best_result["silhouette_score"], 4)
+)
+
+
+# 13. Membuat grafik evaluasi
+
+plt.figure(figsize=(9, 6))
+
+plt.plot(
+    evaluation_df["n_clusters"],
+    evaluation_df["silhouette_score"],
+    marker="o"
+)
+
+plt.title("K-Means Cluster Evaluation")
+plt.xlabel("Number of Clusters")
+plt.ylabel("Silhouette Score")
+plt.xticks(range(2, 7))
+plt.grid(alpha=0.3)
+plt.tight_layout()
+
+plt.savefig(
+    "output/cluster_evaluation.png",
+    dpi=300
+)
+
+plt.close()
+
+print("\nCluster evaluation completed.")
