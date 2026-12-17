@@ -7,3 +7,20 @@ venv/
 .vscode/
 .idea/
 .pytest_cache/
+
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated output
