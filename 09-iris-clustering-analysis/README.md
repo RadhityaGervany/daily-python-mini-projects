@@ -51,3 +51,20 @@ The output folder contains:
 - Understand feature scaling
 - Evaluate clustering performance
 - Visualize high-dimensional data using PCA
+
+## Cluster Evaluation
+
+The project evaluates K-Means clustering with
+different numbers of clusters, ranging from 2 to 6.
+
+Evaluation uses the Silhouette Score to measure
+how well-separated the clusters are.
+
+The experiment generates:
+
+- `cluster_evaluation.csv`
+- `cluster_evaluation.png`
+
+A higher Silhouette Score indicates better
+cluster separation, although it does not
+automatically mean the clusters are meaningful.
