@@ -102,3 +102,20 @@ Status: Completed
 - HTTP GET and POST
 
 Status: Completed
+
+## Day 13 - Iris Flower Clustering Analysis
+
+- Created an Iris clustering project.
+- Applied StandardScaler for feature scaling.
+- Implemented K-Means clustering.
+- Evaluated clustering using Silhouette Score.
+- Visualized clusters using PCA.
+- Exported clustering results to CSV.
+
+Technologies:
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
