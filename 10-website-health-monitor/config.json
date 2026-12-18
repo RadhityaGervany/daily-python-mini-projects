@@ -1,0 +1,8 @@
+{
+  "websites": [
+    "https://www.google.com",
+    "https://github.com",
+    "https://www.python.org"
+  ],
+  "timeout": 10
+}
