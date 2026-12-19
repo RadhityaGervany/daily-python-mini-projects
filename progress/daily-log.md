@@ -119,3 +119,20 @@ Technologies:
 - NumPy
 - Matplotlib
 - Scikit-learn
+
+## Day 15 - Customer Segmentation Analysis
+
+- Generated synthetic customer transaction data.
+- Implemented RFM analysis.
+- Applied feature scaling.
+- Implemented K-Means clustering.
+- Evaluated clustering using Silhouette Score.
+- Visualized customer segments.
+
+Technologies:
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Scikit-learn
