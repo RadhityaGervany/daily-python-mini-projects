@@ -136,3 +136,20 @@ Technologies:
 - NumPy
 - Matplotlib
 - Scikit-learn
+
+## Day 16 - Retail Sales SQL Analytics
+
+- Generated synthetic retail transaction data.
+- Created SQLite sales database.
+- Implemented SQL business analytics queries.
+- Analyzed product and category revenue.
+- Analyzed monthly sales performance.
+- Identified top customers.
+- Exported query results to CSV.
+
+Technologies:
+
+- Python
+- SQLite
+- SQL
+- Pandas
