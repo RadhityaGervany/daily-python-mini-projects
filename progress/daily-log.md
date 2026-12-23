@@ -153,3 +153,21 @@ Technologies:
 - SQLite
 - SQL
 - Pandas
+
+## Day 17 - Customer Churn Prediction
+
+- Generated 1,000 synthetic customer records.
+- Implemented a Logistic Regression classifier.
+- Built a preprocessing and training pipeline.
+- Evaluated accuracy, precision, recall, and F1-score.
+- Generated a confusion matrix.
+- Saved the trained model using Joblib.
+
+Technologies:
+
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Joblib
